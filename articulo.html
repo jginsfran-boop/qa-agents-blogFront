@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué es un agente de IA? — QA Agents Blog</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Enlace de salto para navegación por teclado -->
+    <a href="#contenido-articulo" class="skip-link">Saltar al contenido</a>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-qa sticky-top" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">QA <span>Agents</span> Blog</a>
+
+            <button class="navbar-toggler border-secondary" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="articulo.html">Artículos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#temas">Temas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#herramientas">Herramientas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#acerca">Acerca de</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <main id="contenido-articulo">
+
+    <!-- CABECERA DEL ARTÍCULO -->
+    <section class="py-5" style="background-color: #1e293b; border-bottom: 1px solid #334155;" aria-labelledby="titulo-articulo">
+        <div class="container">
+            <span class="card-tag">Fundamentos</span>
+            <h1 id="titulo-articulo" style="font-size: 2rem; margin-top: 1rem; line-height: 1.3;">
+                ¿Qué es un agente de IA y cómo puede ayudar a tu equipo de QA?
+            </h1>
+        </div>
+    </section>
+
+
+    <!-- CONTENIDO DEL ARTÍCULO -->
+    <section class="py-5" aria-label="Contenido del artículo">
+        <div class="container">
+
+            <!-- CSS Grid: contenido principal + barra lateral (2fr 1fr) -->
+            <div class="article-layout">
+
+                <!-- Columna principal -->
+                <div>
+
+                    <div class="card-custom">
+                        <h2>¿Qué es un agente de IA?</h2>
+                        <p>
+                            Un agente de IA es un sistema autónomo que puede percibir su entorno,
+                            procesar información y tomar decisiones para cumplir objetivos concretos.
+                            A diferencia de un script tradicional con pasos fijos, un agente puede
+                            <strong style="color: #3b82f6;">adaptarse</strong> a situaciones nuevas y
+                            aprender de los resultados anteriores.
+                        </p>
+                        <p>
+                            Los agentes modernos combinan un modelo de lenguaje (LLM) con herramientas
+                            externas: pueden leer archivos, ejecutar comandos, consultar APIs y analizar
+                            resultados en tiempo real. Esto los hace muy útiles cuando el volumen o la
+                            complejidad de las tareas supera lo que un humano puede manejar de forma manual.
+                        </p>
+                    </div>
+
+                    <div class="card-custom">
+                        <h2>Aplicaciones en Quality Assurance</h2>
+                        <p>
+                            En el mundo del <strong style="color: #3b82f6;">QA</strong>, los agentes de IA
+                            pueden integrarse en varias etapas del ciclo de pruebas:
+                        </p>
+
+                        <!-- CSS Grid 2x2: repeat(2, 1fr) → 1 col en móvil -->
+                        <div class="qa-apps-grid">
+                            <div style="background-color: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 1rem;">
+                                <h3 style="font-size: 1rem; color: #93c5fd; margin-bottom: 0.5rem;">Generación de casos</h3>
+                                <p style="font-size: 0.88rem; color: #94a3b8; margin: 0;">
+                                    Lee los requisitos y genera automáticamente escenarios de prueba,
+                                    incluyendo casos borde y flujos negativos.
+                                </p>
+                            </div>
+                            <div style="background-color: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 1rem;">
+                                <h3 style="font-size: 1rem; color: #93c5fd; margin-bottom: 0.5rem;">Ejecución autónoma</h3>
+                                <p style="font-size: 0.88rem; color: #94a3b8; margin: 0;">
+                                    Ejecuta suites de pruebas completas sin intervención humana
+                                    y entrega un resumen de resultados al finalizar.
+                                </p>
+                            </div>
+                            <div style="background-color: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 1rem;">
+                                <h3 style="font-size: 1rem; color: #93c5fd; margin-bottom: 0.5rem;">Análisis de fallos</h3>
+                                <p style="font-size: 0.88rem; color: #94a3b8; margin: 0;">
+                                    Revisa los logs de error, identifica la causa raíz y sugiere
+                                    correcciones al equipo de desarrollo.
+                                </p>
+                            </div>
+                            <div style="background-color: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 1rem;">
+                                <h3 style="font-size: 1rem; color: #93c5fd; margin-bottom: 0.5rem;">Reportes de bugs</h3>
+                                <p style="font-size: 0.88rem; color: #94a3b8; margin: 0;">
+                                    Genera reportes estructurados con pasos para reproducir el error,
+                                    evidencia adjunta y prioridad estimada.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-custom">
+                        <h2>Impacto real en los equipos</h2>
+                        <p>
+                            Los equipos que han adoptado agentes de IA en sus flujos de QA reportan
+                            resultados concretos:
+                        </p>
+                        <ul style="color: #94a3b8; line-height: 2.2; padding-left: 1.5rem;">
+                            <li>Reducción del <strong style="color: #3b82f6;">60%</strong> en el tiempo dedicado a pruebas de regresión</li>
+                            <li>Detección de hasta un <strong style="color: #3b82f6;">35%</strong> más de defectos en etapas tempranas</li>
+                            <li>El equipo puede enfocarse en tareas de <strong style="color: #3b82f6;">mayor valor estratégico</strong></li>
+                        </ul>
+                        <p>
+                            El punto clave es que los agentes no reemplazan al tester, sino que
+                            <em>amplifican</em> su capacidad. El profesional humano sigue siendo necesario
+                            para diseñar estrategias, interpretar resultados complejos y aplicar el
+                            contexto de negocio que ninguna IA puede inferir por sí sola.
+                        </p>
+                    </div>
+
+                    <!-- Botón de regreso -->
+                    <a href="index.html" class="btn-qa-outline">&larr; Volver al inicio</a>
+
+                </div><!-- fin columna principal -->
+
+
+                <!-- Barra lateral -->
+                <div>
+
+                    <div class="card-custom" style="margin-bottom: 1.5rem;">
+                        <h3 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: #64748b; font-family: 'Roboto', sans-serif; font-weight: 700;">
+                            Más artículos
+                        </h3>
+                        <hr style="border-color: #334155; margin: 0.75rem 0;">
+                        <a href="#" style="display: block; color: #93c5fd; text-decoration: none; font-size: 0.9rem; padding: 0.5rem 0; border-bottom: 1px solid #1e293b;">
+                            El futuro del QA: humanos + agentes juntos
+                        </a>
+                        <a href="#" style="display: block; color: #93c5fd; text-decoration: none; font-size: 0.9rem; padding: 0.5rem 0; border-bottom: 1px solid #1e293b;">
+                            Generación automática de casos de prueba
+                        </a>
+                        <a href="#" style="display: block; color: #93c5fd; text-decoration: none; font-size: 0.9rem; padding: 0.5rem 0; border-bottom: 1px solid #1e293b;">
+                            Análisis predictivo de defectos con ML
+                        </a>
+                        <a href="#" style="display: block; color: #93c5fd; text-decoration: none; font-size: 0.9rem; padding: 0.5rem 0;">
+                            IA en el pipeline CI/CD
+                        </a>
+                    </div>
+
+                    <div class="card-custom">
+                        <h3 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: #64748b; font-family: 'Roboto', sans-serif; font-weight: 700;">
+                            Sobre este blog
+                        </h3>
+                        <hr style="border-color: #334155; margin: 0.75rem 0;">
+                        <p style="font-size: 0.88rem; color: #64748b; margin: 0;">
+                            Proyecto académico del curso Desarrollo Web II. Explora la intersección
+                            entre la inteligencia artificial y el aseguramiento de calidad del software.
+                        </p>
+                        <a href="index.html#acerca" class="btn-qa" style="display: inline-block; margin-top: 1rem; font-size: 0.85rem; padding: 0.5rem 1.2rem;">
+                            Acerca del blog
+                        </a>
+                    </div>
+
+                </div><!-- fin barra lateral -->
+
+            </div><!-- fin article-layout -->
+        </div>
+    </section>
+
+
+    </main><!-- fin main -->
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p style="font-size:1.1rem; font-family:'Playfair Display',serif; color:#e2e8f0; margin-bottom:0;">
+                    QA <span style="color:#3b82f6;">Agents</span> Blog
+                </p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

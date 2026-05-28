@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA Agents Blog — IA para equipos de calidad</title>
+
+    <!-- ================================================
+         FUENTES DE GOOGLE FONTS
+         ================================================ -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- ================================================
+         BOOTSTRAP 5
+         ================================================ -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ================================================
+         ESTILOS PERSONALIZADOS
+         ================================================ -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Enlace de salto para navegación por teclado -->
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido</a>
+
+    <!-- ================================================
+         NAVBAR (Bootstrap + personalizado)
+         ================================================ -->
+    <nav class="navbar navbar-expand-lg navbar-qa sticky-top" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="#">QA <span>Agents</span> Blog</a>
+
+            <button class="navbar-toggler border-secondary" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#articulos">Artículos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#temas">Temas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#herramientas">Herramientas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#acerca">Acerca de</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <main id="contenido-principal">
+
+    <!-- ================================================
+         HERO SECTION
+         ================================================ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+        <div class="container">
+            <h1 id="hero-titulo">
+                Inteligencia Artificial<br>
+                para equipos de <span class="accent">QA</span>
+            </h1>
+            <p class="lead">
+                Explora cómo los agentes de IA están transformando el control de calidad
+                del software: automatización, testing inteligente y mucho más.
+            </p>
+            <div class="hero-cta">
+                <a href="#articulos" class="btn-qa">Ver artículos</a>
+                <a href="#acerca" class="btn-qa-outline">Acerca del blog</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================================================
+         SECCIÓN: ARTÍCULOS DEL BLOG
+         
+         ================================================ -->
+    <section class="py-5" id="articulos" aria-labelledby="titulo-articulos">
+        <div class="container">
+
+            <div class="section-title">
+                <h2 id="titulo-articulos">Artículos recientes</h2>
+                <hr class="divider">
+                <p>Guías prácticas y casos de uso reales sobre IA aplicada al mundo del QA.</p>
+            </div>
+
+            <!-- Fila 1: artículos destacados (CSS Grid — 2fr 1fr) -->
+            <div class="articles-grid-main">
+                <div class="card-custom">
+                    <span class="card-tag">Fundamentos</span>
+                    <h3>¿Qué es un agente de IA y cómo puede ayudar a tu equipo de QA?</h3>
+                    <p>
+                        Los agentes de IA son sistemas autónomos capaces de percibir su entorno,
+                        tomar decisiones y ejecutar acciones para cumplir objetivos. En el contexto
+                        del QA, estos agentes pueden ejecutar suites de pruebas, analizar fallos,
+                        reportar bugs y sugerir correcciones sin intervención humana constante.
+                    </p>
+                    <p>
+                        Un agente bien configurado puede reducir el tiempo de regresión hasta un
+                        <strong style="color:#3b82f6;">60%</strong> y detectar defectos que los
+                        testers manuales suelen pasar por alto debido al volumen de datos.
+                    </p>
+                    <a href="articulo.html" class="read-more">Leer artículo completo &#8594;</a>
+                </div>
+                <div class="card-custom">
+                    <span class="card-tag">Tendencias</span>
+                    <h3>El futuro del QA: humanos + agentes trabajando juntos</h3>
+                    <p>
+                        La IA no reemplaza al tester, lo potencia. Los equipos de QA del futuro
+                        serán híbridos: profesionales que diseñan estrategias y agentes que
+                        ejecutan, analizan y aprenden de cada ciclo.
+                    </p>
+                    <a href="#" class="read-more">Leer artículo completo &#8594;</a>
+                </div>
+            </div>
+
+            <!-- Fila 2: tres columnas iguales (CSS Grid — repeat(3, 1fr)) -->
+            <div class="articles-grid-secondary">
+                <div class="card-custom">
+                    <span class="card-tag">Automatización</span>
+                    <h3>Generación automática de casos de prueba con IA</h3>
+                    <p>
+                        Herramientas como GitHub Copilot y modelos de lenguaje pueden leer
+                        los requisitos y generar casos de prueba en segundos, cubriendo
+                        bordes y escenarios negativos de forma exhaustiva.
+                    </p>
+                    <a href="#" class="read-more">Leer más &#8594;</a>
+                </div>
+                <div class="card-custom">
+                    <span class="card-tag">Análisis</span>
+                    <h3>Análisis predictivo de defectos con machine learning</h3>
+                    <p>
+                        Los modelos de ML pueden analizar el historial de bugs y predecir
+                        qué módulos son más propensos a fallar en cada release, permitiendo
+                        priorizar las pruebas de forma inteligente.
+                    </p>
+                    <a href="#" class="read-more">Leer más &#8594;</a>
+                </div>
+                <div class="card-custom">
+                    <span class="card-tag">Integración</span>
+                    <h3>IA en el pipeline CI/CD: testing continuo e inteligente</h3>
+                    <p>
+                        Integrar agentes de IA en pipelines de Jenkins, GitHub Actions o
+                        GitLab CI permite ejecutar pruebas adaptativas que se ajustan
+                        automáticamente según los cambios en el código.
+                    </p>
+                    <a href="#" class="read-more">Leer más &#8594;</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================================================
+         SECCIÓN: TEMAS CUBIERTOS
+         ================================================ -->
+    <section class="section-temas" id="temas" aria-labelledby="titulo-temas">
+        <div class="container">
+
+            <div class="section-title">
+                <h2 id="titulo-temas">Temas que cubrimos</h2>
+                <hr class="divider">
+                <p>Todo lo que necesitas saber sobre IA aplicada a Quality Assurance.</p>
+            </div>
+
+            <!-- CSS Grid: 2 columnas — repeat(2, 1fr) -->
+            <div class="temas-grid">
+                <div class="tema-item">
+                    <span class="tema-icon" role="img" aria-label="Robot">🤖</span>
+                    <div>
+                        <h4>Agentes de IA autónomos</h4>
+                        <p>Diseño, configuración y despliegue de agentes para tareas de testing.</p>
+                    </div>
+                </div>
+                <div class="tema-item">
+                    <span class="tema-icon" role="img" aria-label="Tubo de ensayo">🧪</span>
+                    <div>
+                        <h4>Automatización inteligente de pruebas</h4>
+                        <p>Generación de casos de prueba y ejecución adaptativa con IA.</p>
+                    </div>
+                </div>
+                <div class="tema-item">
+                    <span class="tema-icon" role="img" aria-label="Gráfico de barras">📊</span>
+                    <div>
+                        <h4>Análisis y reportes con IA</h4>
+                        <p>Interpretación automática de resultados y clasificación de defectos.</p>
+                    </div>
+                </div>
+                <div class="tema-item">
+                    <span class="tema-icon" role="img" aria-label="Eslabón de cadena">🔗</span>
+                    <div>
+                        <h4>Integración CI/CD</h4>
+                        <p>Pipelines de calidad continua potenciados por modelos de lenguaje.</p>
+                    </div>
+                </div>
+                <div class="tema-item">
+                    <span class="tema-icon" role="img" aria-label="Escudo">🛡️</span>
+                    <div>
+                        <h4>QA de seguridad con IA</h4>
+                        <p>Detección automática de vulnerabilidades y análisis de código estático.</p>
+                    </div>
+                </div>
+                <div class="tema-item">
+                    <span class="tema-icon" role="img" aria-label="Teléfono móvil">📱</span>
+                    <div>
+                        <h4>Testing móvil y multiplataforma</h4>
+                        <p>Agentes que prueban apps en múltiples dispositivos y sistemas operativos.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================================================
+         SECCIÓN: HERRAMIENTAS
+         (CSS Grid + badges personalizados)
+         ================================================ -->
+    <section class="py-5" id="herramientas" aria-labelledby="titulo-herramientas" style="background-color: #1e293b;">
+        <div class="container">
+
+            <div class="section-title">
+                <h2 id="titulo-herramientas">Herramientas populares</h2>
+                <hr class="divider">
+                <p>Las tecnologías más usadas en equipos de QA modernos que integran IA.</p>
+            </div>
+
+            <!-- CSS Grid: repeat(4, 1fr) → 2 cols en tablet → 2 cols en móvil -->
+            <div class="tools-grid">
+                <div class="tool-badge">GitHub Copilot</div>
+                <div class="tool-badge">Testim AI</div>
+                <div class="tool-badge">Mabl</div>
+                <div class="tool-badge">Applitools</div>
+                <div class="tool-badge">Selenium + AI</div>
+                <div class="tool-badge">Playwright</div>
+                <div class="tool-badge">LangChain</div>
+                <div class="tool-badge">Claude API</div>
+            </div>
+
+            <!-- Código con fuente monospace Fira Code -->
+            <div class="mt-5">
+                <h3 style="color:#93c5fd; margin-bottom: 1rem;">Ejemplo de agente con Python</h3>
+                <div style="background-color:#0f172a; border:1px solid #334155; border-radius:10px; padding:1.5rem;">
+                    <pre style="color:#7dd3fc; font-family:'Fira Code',monospace; font-size:0.88rem; margin:0; overflow-x:auto;">
+<span style="color:#94a3b8;"># Agente QA básico con LangChain</span>
+<span style="color:#f472b6;">from</span> langchain.agents <span style="color:#f472b6;">import</span> initialize_agent
+<span style="color:#f472b6;">from</span> langchain.tools  <span style="color:#f472b6;">import</span> Tool
+
+qa_tools = [
+    Tool(name=<span style="color:#86efac;">"run_tests"</span>,   func=run_test_suite),
+    Tool(name=<span style="color:#86efac;">"analyze_log"</span>, func=analyze_failure_log),
+    Tool(name=<span style="color:#86efac;">"create_bug"</span>,  func=create_bug_report),
+]
+
+agent = initialize_agent(qa_tools, llm, agent=<span style="color:#86efac;">"zero-shot-react"</span>)
+agent.run(<span style="color:#86efac;">"Ejecuta las pruebas de regresión y reporta los fallos"</span>)</pre>
+                </div>
+                <p style="margin-top:0.75rem; font-size:0.85rem; color:#64748b;">
+                    <code>Fira Code</code> — fuente monospace cargada desde Google Fonts, ideal para mostrar código.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================================================
+         SECCIÓN: ACERCA DEL BLOG
+         ================================================ -->
+    <section class="section-about" id="acerca" aria-labelledby="titulo-acerca">
+        <div class="container">
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8 text-center">
+                    <span class="about-icon" role="img" aria-label="Robot">🤖</span>
+                    <h2 id="titulo-acerca">Acerca de QA Agents Blog</h2>
+                    <p>
+                        Somos un espacio dedicado a explorar la intersección entre la
+                        <strong style="color:#3b82f6;">inteligencia artificial</strong> y el
+                        <strong style="color:#3b82f6;">aseguramiento de la calidad del software</strong>.
+                    </p>
+                    <p>
+                        Nuestro objetivo es ayudar a QA Engineers, Testers y Tech Leads a entender
+                        y adoptar herramientas de IA que hagan su trabajo más eficiente, preciso y satisfactorio.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2 justify-content-center mt-3">
+                        <a href="#articulos" class="btn btn-primary">Ver artículos</a>
+                        <a href="#temas" class="btn btn-secondary">Temas</a>
+                        <a href="#herramientas" class="btn btn-success">Herramientas</a>
+                        <a href="../semana3/index.html" class="btn btn-outline-light">Semana 3</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================================================
+         NEWSLETTER
+         ================================================ -->
+    <section class="section-newsletter">
+        <div class="container">
+            <h2>Mantente al día con el QA del futuro</h2>
+            <p style="color:#94a3b8; max-width:500px; margin:0.5rem auto 2rem;">
+                Recibe los artículos más recientes directamente en tu correo.
+            </p>
+            <!-- Formulario Bootstrap -->
+            <form class="d-flex gap-2 justify-content-center flex-wrap" aria-label="Formulario de suscripción al newsletter">
+                <label for="email-newsletter" class="visually-hidden">Correo electrónico</label>
+                <input type="email"
+                       id="email-newsletter"
+                       name="email"
+                       class="form-control"
+                       placeholder="tu@correo.com"
+                       autocomplete="email"
+                       style="max-width:320px; background-color:#1e293b; border-color:#334155; color:#e2e8f0;">
+                <button type="submit" class="btn-qa">Suscribirse</button>
+            </form>
+        </div>
+    </section>
+
+    </main><!-- fin main -->
+
+    <!-- ================================================
+         FOOTER
+         ================================================ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p style="font-size:1.1rem; font-family:'Playfair Display',serif; color:#e2e8f0; margin-bottom:0;">
+                    QA <span style="color:#3b82f6;">Agents</span> Blog
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================================================
+         BOOTSTRAP JS
+         ================================================ -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

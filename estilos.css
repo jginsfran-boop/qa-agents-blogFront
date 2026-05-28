@@ -1,0 +1,615 @@
+/* ============================================================
+   QA AGENTS BLOG — Hoja de estilos principal
+   
+   ============================================================ */
+
+/* Reset base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ── SKIP LINK (accesibilidad — navegación por teclado) ─────── */
+.skip-link {
+    position: absolute;
+    top: -100%;
+    left: 0;
+    background-color: #3b82f6;
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    z-index: 9999;
+    border-radius: 0 0 8px 0;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* ── BODY ──────────────────────────────────────────────────── */
+body {
+    font-family: 'Roboto', sans-serif;   /* Google Font */
+    background-color: #0f172a;           /* color hexadecimal — azul muy oscuro */
+    color: #e2e8f0;
+    padding: 0;
+    margin: 0;
+}
+
+/* ── TÍTULOS (Google Font: Playfair Display) ────────────────── */
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 3rem;       /* rem: relativo al root */
+    margin-bottom: 1rem;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 1.9rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #3b82f6;    /* color hexadecimal */
+}
+
+h3 {
+    color: #93c5fd;
+    font-size: 1.3rem;
+    margin-bottom: 0.75rem;
+}
+
+p {
+    font-size: 1rem;       /* rem */
+    line-height: 1.75;
+    color: #cbd5e1;
+    margin-bottom: 1rem;
+}
+
+/* ── NAVBAR PERSONALIZADO ───────────────────────────────────── */
+.navbar-qa {
+    background-color: #1e293b;           /* hexadecimal */
+    border-bottom: 2px solid #1e40af;
+    padding: 1rem 0;                     /* padding vertical */
+}
+
+.navbar-qa .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: #ffffff;
+}
+
+.navbar-qa .navbar-brand span {
+    color: #3b82f6;
+}
+
+.navbar-qa .nav-link {
+    color: #94a3b8;
+    font-weight: 500;
+    margin: 0 0.25rem;                   /* margin horizontal */
+    transition: color 0.3s ease;
+}
+
+.navbar-qa .nav-link:hover {
+    color: #3b82f6;
+}
+
+.navbar-qa .nav-link.active {
+    color: #3b82f6;
+}
+
+/* ── HERO SECTION ────────────────────────────────────────────── */
+.hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+    padding: 6rem 0 5rem;               /* padding: arriba/abajo */
+    text-align: center;
+}
+
+.hero-badge {
+    display: inline-block;
+    background-color: rgba(59, 130, 246, 0.15);    /* rgba */
+    border: 1px solid rgba(59, 130, 246, 0.4);
+    color: #93c5fd;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.4rem 1.1rem;
+    border-radius: 999px;
+    margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    line-height: 1.2;
+    margin-bottom: 1.25rem;
+}
+
+.hero h1 .accent {
+    color: #3b82f6;                      /* hexadecimal */
+}
+
+.hero p.lead {
+    font-size: 1.15rem;
+    color: #94a3b8;                      /* hexadecimal */
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+/* ── TARJETAS DE ARTÍCULO (card-custom del demo adaptada) ────── */
+.card-custom {
+    background-color: #1e293b;           /* hexadecimal */
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 1.75rem;                    /* padding interno */
+    margin-bottom: 1.5rem;               /* margin externo */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.card-custom .card-tag {
+    display: inline-block;
+    background-color: rgba(59, 130, 246, 0.15);  /* rgba */
+    color: #93c5fd;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    padding: 0.25rem 0.65rem;
+    border-radius: 4px;
+    margin-bottom: 0.9rem;
+}
+
+.card-custom h3 {
+    font-size: 1.15rem;
+    color: #ffffff;
+    margin-bottom: 0.75rem;
+}
+
+.card-custom p {
+    font-size: 0.95rem;
+    color: #94a3b8;
+    margin-bottom: 1.25rem;
+}
+
+.card-custom .read-more {
+    color: #3b82f6;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    transition: gap 0.2s ease;
+}
+
+.card-custom .read-more:hover {
+    gap: 0.6rem;
+    color: #60a5fa;
+}
+
+/* ── SECCIÓN "ACERCA DE" ─────────────────────────────────────── */
+.section-about {
+    background-color: #1e293b;
+    border-top: 1px solid #334155;
+    border-bottom: 1px solid #334155;
+    padding: 4rem 0;                     /* padding top/bottom */
+}
+
+.about-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* ── SECCIÓN "TEMAS CUBIERTOS" ───────────────────────────────── */
+.section-temas {
+    padding: 4.5rem 0;
+}
+
+.tema-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem;                    /* padding */
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    margin-bottom: 1rem;                 /* margin */
+    transition: border-color 0.3s ease;
+}
+
+.tema-item:hover {
+    border-color: #3b82f6;
+}
+
+.tema-item .tema-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.tema-item h4 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #e2e8f0;
+    margin-bottom: 0.25rem;
+}
+
+.tema-item p {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin: 0;
+}
+
+/* ── DEMOSTRACIÓN PADDING VS MARGIN (del demo original) ──────── */
+.section-demo {
+    padding: 4rem 0;
+    background-color: hsl(215, 28%, 9%); /* HSL — mismo tono que el fondo */
+}
+
+.demo-padding {
+    background-color: #fbbf24;           /* hexadecimal */
+    border: 3px solid #f59e0b;
+    color: #1e293b;
+    font-weight: 700;
+    padding: 20px;                       /* espacio INTERNO */
+    display: inline-block;
+    border-radius: 8px;
+}
+
+.demo-margin {
+    background-color: #3b82f6;           /* hexadecimal */
+    color: white;
+    border: 3px solid #2563eb;
+    margin: 30px;                        /* espacio EXTERNO */
+    display: inline-block;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* ── SECCIÓN HERRAMIENTAS ────────────────────────────────────── */
+.tool-badge {
+    background-color: #0f172a;
+    border: 1px solid #3b82f6;
+    color: #93c5fd;
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.tool-badge:hover {
+    background-color: rgba(59, 130, 246, 0.15);
+}
+
+/* ── CÓDIGO con fuente monospace (Fira Code) ─────────────────── */
+code {
+    font-family: 'Fira Code', monospace;
+    background-color: #0f172a;
+    color: #7dd3fc;
+    padding: 0.15rem 0.45rem;
+    border-radius: 4px;
+    font-size: 0.88rem;
+    border: 1px solid #334155;
+}
+
+/* ── BOTÓN PERSONALIZADO (del demo adaptado) ─────────────────── */
+.btn-qa {
+    background-color: #3b82f6;           /* hexadecimal */
+    color: white;
+    border: none;
+    padding: 0.7rem 1.75rem;             /* padding */
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-qa:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+    color: white;
+    box-shadow: 0 6px 18px rgba(59, 130, 246, 0.4);
+}
+
+.btn-qa-outline {
+    background-color: transparent;
+    color: #3b82f6;
+    border: 2px solid #3b82f6;
+    padding: 0.65rem 1.75rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-qa-outline:hover {
+    background-color: #3b82f6;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ── DEMO COLORES (del demo original) ────────────────────────── */
+.color-card {
+    width: 100px;
+    height: 100px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 8px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 700;
+    text-align: center;
+    font-size: 11px;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.color-nombre  { background-color: #ef4444; }          /* nombre CSS */
+.color-hex     { background-color: #3b82f6; }          /* hexadecimal */
+.color-rgb     { background-color: rgb(16, 185, 129); }/* RGB */
+.color-rgba    { background-color: rgba(139, 92, 246, 0.85); } /* RGBA */
+.color-hsl     { background-color: hsl(38, 92%, 50%); color: #1e293b; } /* HSL */
+.color-hsla    { background-color: hsla(280, 70%, 55%, 0.85); }/* HSLA */
+
+/* ── DEMO UNIDADES (del demo original) ───────────────────────── */
+.demo-unidades {
+    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.px-demo   { font-size: 18px;    background-color: rgba(255,255,255,0.1); padding: 10px; border-radius: 6px; margin-bottom: 8px; }
+.rem-demo  { font-size: 1.2rem;  background-color: rgba(255,255,255,0.1); padding: 0.6rem; border-radius: 6px; margin-bottom: 8px; }
+.pct-demo  { width: 50%;         background-color: rgba(255,255,255,0.1); padding: 10px; border-radius: 6px; margin-bottom: 8px; }
+.vw-demo   { font-size: 2.5vw;   background-color: rgba(255,255,255,0.1); padding: 10px; border-radius: 6px; }
+
+/* ── NEWSLETTER ──────────────────────────────────────────────── */
+.section-newsletter {
+    background: linear-gradient(135deg, #1e1b4b 0%, #1e293b 100%);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+/* ── FOOTER ──────────────────────────────────────────────────── */
+footer {
+    background-color: #020617;           /* hexadecimal — casi negro */
+    border-top: 1px solid #1e293b;
+    padding: 2.5rem 0;                   /* padding */
+    text-align: center;
+    color: #475569;
+    font-size: 0.88rem;
+}
+
+footer a {
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #60a5fa;
+}
+
+/* ── UTILIDADES ──────────────────────────────────────────────── */
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title p {
+    color: #64748b;
+    max-width: 520px;
+    margin: 0.5rem auto 0;
+}
+
+.text-accent { color: #3b82f6; }
+.text-muted-qa { color: #64748b; }
+
+.divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+    border: none;
+    margin: 0.75rem auto;
+    width: 60px;
+}
+
+
+/* ================================================================
+   SEMANA 6 — DISEÑO RESPONSIVO
+   Flexbox · CSS Grid · Media Queries
+   ================================================================ */
+
+/* ── CSS GRID: Layout de artículos ──────────────────────────────── */
+.articles-grid-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.articles-grid-secondary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+/* Quita margin-bottom en tarjetas dentro de grids (el gap lo maneja) */
+.articles-grid-main .card-custom,
+.articles-grid-secondary .card-custom {
+    margin-bottom: 0;
+}
+
+/* ── CSS GRID: Sección temas ────────────────────────────────────── */
+.temas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.temas-grid .tema-item {
+    margin-bottom: 0;
+}
+
+/* ── CSS GRID: Herramientas ─────────────────────────────────────── */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+/* ── CSS GRID: Artículo — contenido principal + sidebar ─────────── */
+.article-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+/* ── CSS GRID: Apps de QA (2x2 en articulo.html) ───────────────── */
+.qa-apps-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 0.75rem;
+}
+
+/* ── FLEXBOX: Botones del Hero ──────────────────────────────────── */
+.hero-cta {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+/* ── FLEXBOX: Footer ────────────────────────────────────────────── */
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+/* ================================================================
+   MEDIA QUERIES — Breakpoints responsivos
+   ================================================================ */
+
+/* ── Desktop grande (>= 1200px) ─────────────────────────────────── */
+@media (min-width: 1200px) {
+    .articles-grid-main {
+        grid-template-columns: 3fr 2fr;
+    }
+}
+
+/* ── Tablet (768px – 991px) ─────────────────────────────────────── */
+@media (max-width: 991px) {
+    .article-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ── Móvil (< 768px) ────────────────────────────────────────────── */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        line-height: 1.25;
+    }
+
+    .hero {
+        padding: 4rem 0 3rem;
+    }
+
+    .hero p.lead {
+        font-size: 1rem;
+    }
+
+    .articles-grid-main {
+        grid-template-columns: 1fr;
+    }
+
+    .articles-grid-secondary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .temas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-title {
+        margin-bottom: 2rem;
+    }
+
+    .navbar-qa .navbar-brand {
+        font-size: 1.25rem;
+    }
+}
+
+/* ── Móvil pequeño (< 576px) ────────────────────────────────────── */
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero {
+        padding: 3rem 0 2.5rem;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .articles-grid-secondary {
+        grid-template-columns: 1fr;
+    }
+
+    .card-custom {
+        padding: 1.25rem;
+    }
+
+    .qa-apps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    pre {
+        font-size: 0.75rem !important;
+    }
+}
